@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TitanGym - Equipamiento y Alto Rendimiento</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f8f8;
+            color: #333;
+        }
+
+        /* --- Encabezado y Navegación --- */
+        .header {
+            background-color: #ffffff;
+            border-bottom: 3px solid #6c5ce7; /* Borde violeta */
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #1a1a1a;
+        }
+        .nav-button {
+            background-color: #6c5ce7;
+            color: white;
+            padding: 8px 15px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        .nav-button:hover {
+            background-color: #5d4ae0;
+        }
+
+        /* --- Sección Principal (Héroe) --- */
+        .hero {
+            padding: 50px 50px 20px 50px;
+        }
+        .hero h1 {
+            font-size: 5vw; 
+            color: #1a1a1a;
+            margin-bottom: 20px;
+            line-height: 1.1;
+        }
+        .main-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 30px;
+        }
+
+        /* --- Imágenes y Contenido --- */
+        .main-image {
+            width: 100%;
+            height: 500px; /* Altura fija para la imagen principal */
+            border-radius: 8px;
+            object-fit: cover;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .sidebar {
+            background-color: #e6e6fa; /* Color lavanda claro */
+            padding: 30px;
+            border-radius: 8px;
+        }
+        .sidebar h2 {
+            color: #6c5ce7;
+            font-size: 1.8em;
+            margin-top: 0;
+        }
+        .sidebar p {
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        /* --- Grid de Tarjetas Inferior --- */
+        .cards-grid {
+            margin-top: 40px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+        .card {
+            background-color: #ffffff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+        }
+        .card-title {
+            padding: 15px;
+            font-size: 1.4em;
+            font-weight: bold;
+            color: #1a1a1a;
+            background-color: #f1f1f9;
+        }
+        .card-content {
+            padding: 15px;
+            line-height: 1.5;
+        }
+        .card-image {
+            width: 100%;
+            height: 200px; /* Altura fija para las tarjetas */
+            object-fit: cover;
+        }
+
+        /* --- Media Queries para Responsive --- */
+        @media (max-width: 900px) {
+            .main-image {
+                height: 350px;
+            }
+            .hero h1 {
+                font-size: 8vw;
+            }
+            .main-content {
+                grid-template-columns: 1fr;
+            }
+            .cards-grid {
+                grid-template-columns: 1fr;
+            }
+            .header, .hero {
+                padding: 15px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">💪 TitanGym</div>
+        <a href="#" class="nav-button">REGISTRARSE</a>
+    </header>
+
+    <div class="hero">
+        <h1>ENTRENAMIENTO DE GIMNASIO</h1>
+        
+        <div class="main-content">
+            <div>
+                <img 
+                    src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1ODc5MzJ8MHwxfHNlYXJjaHwxNXx8Z3ltJTIwZXF1aXBtZW50JTIwbm8lMjBwZW9wbGV8ZW58MHx8fHwxNzA1NjA3MzI4fDA&ixlib=rb-4.0.3&q=80&w=1200" 
+                    alt="Fila de pesas y mancuernas en un gimnasio." 
+                    class="main-image">
+            </div>
+
+            <div class="sidebar">
+                <h2>PARA LOS COMPROMETIDOS</h2>
+                <p>En TitanGym te ofrecemos equipamiento de primera categoría y programas de entrenamientos especializados. Si buscas aumentar tu fuerza, resistencia o batir récords personales, aquí encontrarás las herramientas.</p>
+                <p>ÚNETE SI QUIERES SUPERARTE A TI MISMO.</p>
+            </div>
+        </div>
+
+        <div class="cards-grid">
+            
+            <div class="card">
+                <img 
+                    src="https://cdn.static.aptavs.com/imagenes/ejercicios-basicos-de-gimnasio-cuales-son-y-su-importancia/ejercicios-basicos-de-gimnasio.jpg" 
+                    alt="Maquinas de ejercicios de pesas y poleas." 
+                    class="card-image">
+                <div class="card-content">
+                    <div class="card-title">ZONA DE FUERZA Y PESAS</div>
+                    <p>Contamos con una amplia variedad de máquinas de última generación y equipos de peso libre, diseñados para el desarrollo muscular óptimo y la seguridad en cada levantamiento.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img 
+                    src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1ODc5MzJ8MHwxfHNlYXJjaHwxfHxjYXJkaW8lMjBlcXVpcG1lbnQlMjBubyUyMHBlb3BsZXxlbnwwfHx8fDE3MDU2MDczMjh8MA&ixlib=rb-4.0.3&q=80&w=600" 
+                    alt="Fila de cintas de correr y elipticas." 
+                    class="card-image">
+                <div class="card-content">
+                    <div class="card-title">EQUIPOS CARDIOVASCULARES</div>
+                    <p>Mejora tu resistencia y quema calorías en nuestra zona de cardio, equipada con cintas, elípticas y bicicletas de alta tecnología, todas con vistas y entretenimiento.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img 
+                    src="https://media.revistagq.com/photos/65b12cfd195fefc5e6d8fe02/16:9/w_2560,h_1440,c_limit/fitness%20portada.jpg" 
+                    alt="Kettlebells y balones medicinales en el suelo de un gimnasio." 
+                    class="card-image">
+                <div class="card-content">
+                    <div class="card-title">ENTRENAMIENTO FUNCIONAL</div>
+                    <p>Descubre el poder del movimiento natural con nuestro arsenal de pesas rusas (kettlebells), balones medicinales y cuerdas de batalla. Entrena tu cuerpo para la vida real.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <div id="cookie-modal">
+        <div class="modal-content">
+            <h3>🍪 Aviso de Privacidad y Cookies</h3>
+            <p>
+                Utilizamos cookies propias y de terceros para analizar nuestro tráfico y mejorar su experiencia de navegación, adaptando el contenido a sus intereses.
+            </p>
+            <p style="font-size: 0.9em;">
+                Al hacer clic en "Aceptar", usted da su consentimiento para el uso de todas las cookies. Para más detalles, consulte nuestra <a href="#" style="color: #6c5ce7;">Política de Cookies</a>.
+            </p>
+            
+            <div class="modal-buttons">
+                <button class="btn-config" onclick="configureCookies()">Configurar Preferencias</button>
+                <button class="btn-accept" onclick="acceptAllCookies()">Aceptar</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Verifica si el usuario ya aceptó las cookies (simulación)
+            const accepted = localStorage.getItem('cookies_accepted');
+
+            if (!accepted) {
+                // Muestra el modal si no ha aceptado
+                const modal = document.getElementById('cookie-modal');
+                modal.style.display = 'flex';
+                // Añade una clase al body para deshabilitar el scroll de fondo
+                document.body.classList.add('modal-active');
+            }
+        });
+
+        function acceptAllCookies() {
+            // 1. Oculta el modal
+            document.getElementById('cookie-modal').style.display = 'none';
+            // 2. Guarda la preferencia (para no mostrarlo de nuevo)
+            localStorage.setItem('cookies_accepted', 'true');
+            // 3. Quita la clase de bloqueo del body
+            document.body.classList.remove('modal-active');
+            // Aquí iría el código real para cargar los scripts de seguimiento
+            console.log("Cookies aceptadas. Scripts cargados.");
+        }
+        
+        function configureCookies() {
+            // Redirige al usuario a la página de Política de Cookies para gestionar ajustes
+            window.location.href = "politica-de-cookies.html"; // Asegúrate de crear esta página
+        }
+    </script>
+</body>
+</html>
